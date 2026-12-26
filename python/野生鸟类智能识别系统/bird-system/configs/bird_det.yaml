@@ -1,9 +1,0 @@
-#数据集配置文件
-# configs/bird_det.yaml
-path: ./data/detection  # 数据集根目录（相对路径，取决于你运行脚本的位置）
-train: images/train     # 训练集图片路径
-val: images/val         # 验证集图片路径
-
-# 类别列表
-names:
-  0: bird
